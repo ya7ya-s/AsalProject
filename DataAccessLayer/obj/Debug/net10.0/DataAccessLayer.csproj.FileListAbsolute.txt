@@ -1,0 +1,12 @@
+C:\Users\yahya\source\MyWebAPI\DataAccessLayer\obj\Debug\net10.0\DataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\yahya\source\MyWebAPI\DataAccessLayer\obj\Debug\net10.0\DataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yahya\source\MyWebAPI\DataAccessLayer\obj\Debug\net10.0\DataAccessLayer.AssemblyInfoInputs.cache
+C:\Users\yahya\source\MyWebAPI\DataAccessLayer\obj\Debug\net10.0\DataAccessLayer.AssemblyInfo.cs
+C:\Users\yahya\source\MyWebAPI\DataAccessLayer\obj\Debug\net10.0\DataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\yahya\source\MyWebAPI\DataAccessLayer\bin\Debug\net10.0\DataAccessLayer.deps.json
+C:\Users\yahya\source\MyWebAPI\DataAccessLayer\bin\Debug\net10.0\DataAccessLayer.dll
+C:\Users\yahya\source\MyWebAPI\DataAccessLayer\bin\Debug\net10.0\DataAccessLayer.pdb
+C:\Users\yahya\source\MyWebAPI\DataAccessLayer\obj\Debug\net10.0\DataAccessLayer.dll
+C:\Users\yahya\source\MyWebAPI\DataAccessLayer\obj\Debug\net10.0\refint\DataAccessLayer.dll
+C:\Users\yahya\source\MyWebAPI\DataAccessLayer\obj\Debug\net10.0\DataAccessLayer.pdb
+C:\Users\yahya\source\MyWebAPI\DataAccessLayer\obj\Debug\net10.0\ref\DataAccessLayer.dll
